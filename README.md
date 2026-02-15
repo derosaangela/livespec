@@ -1,20 +1,4 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Develop feature changes as you speek
 
-# Run and deploy your AI Studio app
+LiveSpec is the first AI platform that builds MVPs in real-time, just by listening to your product meetings. We close the expensive translation gap between PMs and engineers by turning spoken feature discussions into instant, visual prototypes on screen. AI reports tech specs, technical requirements, blokers before the meeting ends to ship faster. 
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1JYYHN79VGJPHWGYyB3NLP44a1Av_6Yeh
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`

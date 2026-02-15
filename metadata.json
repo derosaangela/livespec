@@ -1,0 +1,7 @@
+{
+  "name": "LiveSpec white",
+  "description": "An active meeting participant that visualizes AI decision-making, extracting schemas and technical blockers in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
